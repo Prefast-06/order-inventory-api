@@ -1,23 +1,8 @@
-# Order & Inventory REST API
+# pytest cache directory #
 
-Backend REST API built with **FastAPI**, **SQLAlchemy**, and **Pydantic** for user management, inventory tracking, and ACID-compliant order processing with rollback safety.
+This directory contains data from the pytest's cache plugin,
+which provides the `--lf` and `--ff` options, as well as the `cache` fixture.
 
-## Tech Stack
-- Python
-- FastAPI
-- SQLAlchemy
-- Pydantic
-- SQLite
-- Uvicorn
-- Pytest
+**Do not** commit this to version control.
 
-## Run
-```bash
-pip install -r requirements.txt
-python -m uvicorn app.main:app --reload
-```
-
-## Test
-```bash
-python -m pytest
-```
+See [the docs](https://docs.pytest.org/en/stable/how-to/cache.html) for more information.
